@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>EMBER CIRCUIT — Sunset Grand Prix · 3 tracks, 3 cars, 6-racer field</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0a0e1a; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; font-family: monospace; }
+  #wrap { text-align: center; }
+  canvas { width: 1280px; height: 720px; max-width: 96vw; max-height: 96vh; background: #0a0e1a; border: 2px solid #2b3345; border-radius: 8px; }
+  #hint { color: #9aa3b2; font-size: 12px; margin-top: 8px; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hint">WASD / arrows drive &middot; SHIFT drift &middot; SPACE boost &middot; P pause &middot; M mute &middot; R restart &middot; ENTER start</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
